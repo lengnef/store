@@ -20,7 +20,7 @@ function loadFontIfNeeded(fontName, fontFile) {
 const FONTS = [
 
   { name: "LF Pinyon Script",        styles: 1, image: "images/LFPinyonScript.jpg",        font: "#",            id: "LF Pinyon Script.zip" },
-  { name: "LF Chapbook Italic",      styles: 1, image: "images/LFChapbookItalic.jpg",      font: "#",            id: "LF Chapbook.zip" },
+  { name: "LF Chapbook Italic",      styles: 1, image: "images/LFChapbookItalic.jpg",      font: "fonts/LF Chapbook - Italic.ttf",   id: "LF Chapbook - Italic.ttf" },
   { name: "LF Beauty Charm",         styles: 1, image: "images/LFBeautyCharm.jpg",         font: "#",            id: "LF Beauty Charm.zip" },
   { name: "LF Panamericana",         styles: 1, image: "images/LFPanamericana.jpg",        font: "fonts/LF Panamericana Uno.ttf",  id: "LF Panamericana Uno.ttf" },
   { name: "LF Bisoca",               styles: 1, image: "images/LFBisoca.jpg",              font: "#",            id: "LF Bisoca.zip" },
