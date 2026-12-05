@@ -19,6 +19,7 @@ function loadFontIfNeeded(fontName, fontFile) {
 
 const FONTS = [
 
+  { name: "LF Crown Title",          styles: 1, image: "images/LFCrownTitle.jpg",          font: "#",            id: "LF Crown Title.zip" },
   { name: "LF Mediterania",          styles: 1, image: "images/LFMediterania.jpg",         font: "#",            id: "LF Mediterania.zip" },
   { name: "LF Pinyon Script",        styles: 1, image: "images/LFPinyonScript.jpg",        font: "#",            id: "LF Pinyon Script.zip" },
   { name: "LF Chapbook Italic",      styles: 1, image: "images/LFChapbookItalic.jpg",      font: "fonts/LF Chapbook - Italic.ttf",   id: "LF Chapbook - Italic.ttf" },
