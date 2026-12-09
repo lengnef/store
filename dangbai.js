@@ -19,6 +19,7 @@ function loadFontIfNeeded(fontName, fontFile) {
 
 const FONTS = [
 
+  { name: "LF Poetry Velvet",        styles: 1, image: "images/LFPoetryVelvet.jpg",        font: "#",            id: "LF Poetry Velvet.zip" },
   { name: "LF Ballet",               styles: 1, image: "images/LFBallet.jpg",              font: "#",            id: "LF Ballet.zip" },
   { name: "LF Crown Title",          styles: 1, image: "images/LFCrownTitle.jpg",          font: "#",            id: "LF Crown Title.zip" },
   { name: "LF Mediterania",          styles: 1, image: "images/LFMediterania.jpg",         font: "#",            id: "LF Mediterania.zip" },
