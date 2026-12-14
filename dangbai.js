@@ -18,7 +18,7 @@ function loadFontIfNeeded(fontName, fontFile) {
 }
 
 const FONTS = [
-
+  { name: "LF Colorful Ball",        styles: 1, image: "images/LFColorfulBall.jpg",        font: "#",            id: "LF Colorful Ball.zip" },
   { name: "LF Roman Noirs",          styles: 2, image: "images/LFRomanNoirs.jpg",          font: "#",            id: "LF Roman Noirs.zip" },
   { name: "LF Poetry Velvet",        styles: 2, image: "images/LFPoetryVelvet.jpg",        font: "#",            id: "LF Poetry Velvet.zip" },
   { name: "LF Ballet",               styles: 1, image: "images/LFBallet.jpg",              font: "#",            id: "LF Ballet.zip" },
