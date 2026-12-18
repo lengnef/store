@@ -19,7 +19,7 @@ function loadFontIfNeeded(fontName, fontFile) {
 
 const FONTS = [
 
-  { name: "LF Crafted Storybook",    styles: 2, image: "images/LFCraftedStorybook.jpg",    font: "#",            id: "LF CraftedStorybook.zip" },
+  { name: "LF Crafted Storybook",    styles: 2, image: "images/LFCraftedStorybook.jpg",    font: "#",            id: "LF Crafted Storybook.zip" },
   { name: "LF SFttungcaroon",        styles: 1, image: "images/LFSFttungcaroon.jpg",       font: "#",            id: "LF SFttungcaroon.zip" },
   { name: "LF Gunplay",              styles: 1, image: "images/LFGunplay.jpg",             font: "#",            id: "LF Gunplay.zip" },
   { name: "LF Colorful Ball",        styles: 1, image: "images/LFColorfulBall.jpg",        font: "#",            id: "LF Colorful Ball.zip" },
