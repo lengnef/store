@@ -19,6 +19,7 @@ function loadFontIfNeeded(fontName, fontFile) {
 
 const FONTS = [
 
+  { name: "LF Mrs Saint Delafield",  styles: 1, image: "images/LFMrsSaintDelafield.jpg",   font: "#",            id: "LF Mrs Saint Delafield.zip" },
   { name: "LF Wisteria Notes",       styles: 1, image: "images/LFWisteriaNotes.jpg",       font: "#",            id: "LF Wisteria Notes.zip" },
   { name: "LF Albanian",             styles: 1, image: "images/LFAlbanian.jpg",            font: "#",            id: "LF Albanian.zip" },
   { name: "LF Galvitra",             styles: 1, image: "images/LFGalvitra.jpg",            font: "#",            id: "LF Galvitra.zip" },
