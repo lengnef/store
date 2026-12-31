@@ -18,7 +18,7 @@ function loadFontIfNeeded(fontName, fontFile) {
 }
 
 const FONTS = [
-
+  { name: "LF Poetic Always",        styles: 2, image: "images/LFPoeticAlways.jpg",        font: "#",            id: "LF Poetic Always.zip" },
   { name: "LF Pksummertimelove",     styles: 1, image: "images/LFPksummertimelove.jpg",    font: "#",            id: "LF Pksummertimelove.zip" },
   { name: "LF Petit Formal Script",  styles: 1, image: "images/LFPetitFormalScript.jpg",   font: "#",            id: "LF Petit Formal Script.zip" },
   { name: "LF Mrs Saint Delafield",  styles: 1, image: "images/LFMrsSaintDelafield.jpg",   font: "#",            id: "LF Mrs Saint Delafield.zip" },
